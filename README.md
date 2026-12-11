@@ -143,3 +143,4 @@ Save with **Ctrl+O**, Enter, then **Ctrl+X**.
 This documentation describes the current application honestly and the intended deployment workflow without claiming that AWS deployment is already complete.
 
 When you're done, tell me **done**. Next, we'll prepare the monitoring directory structure and then review the files together before pushing anything to GitHub.
+Testing Jenkins automatic CI trigger
