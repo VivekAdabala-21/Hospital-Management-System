@@ -69,3 +69,5 @@ secrets/
 # Build and test reports
 dependency-reduced-pom.xml
 >>>>>>> a1e5f8c (Prepare Hospital Management System for Phase 1 deployment)
+frontend/node_modules/
+frontend/dist/
